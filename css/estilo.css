@@ -1,0 +1,40 @@
+/* a{
+    color: green;
+}
+
+p{
+    color: orange;
+}
+
+li{
+    background-color: lightblue;
+    border: 1px solid darkblue;
+}
+
+table{
+    border: 3px solid darkred;
+    background-color: orangered;
+
+}
+
+td {
+    border: 2px solid black;
+} */
+
+
+/* CSS do site americanas de exemplo */
+#topo {
+    background: red;
+}
+
+#promocao {
+    background: grey;
+}
+
+#produtos-promocao {
+    background: lightgray;
+}
+
+.destaque {
+    background: green;
+}

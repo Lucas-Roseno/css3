@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de caixa</title>
+
+    <style>
+        /* 
+            No css e html funcionam com o chamado 'modelo de caixa', basicamente
+            todos os elementos estão dentro de uma caixa.
+            Existem as caixas do tipo 'inline' que vão ocupar somente o lugar do conteúdo, 
+            por exemplo as tags span, a. As do tipo line, cobrem todo o conteúdo que está
+            dentro delas e tambéma linha toda, tipo o h1, p etc.
+
+            Propriedades das caixas: border, padding, margin
+
+            border -> é a linha invísivel que forma uma caixa ao redor do conteúdo interno
+                border: expessura, tipo, cor;
+            
+            padding -> espaçamento entre o conteúdo da caixa e a border. (interno a border)
+
+            margin -> espaçamento da border até outros caixas. (externo a border)
+
+            Alguns elementos já possuem um padding e margin pré definidos, como os h`s, p etc
+        */
+
+        h1 {
+            color: white;
+            background-color: orange;
+            padding: 20px;  
+            margin: 20px; 
+        }
+
+        p {
+            background-color: lightgray;
+            padding: 20px;
+            margin: 20px;
+            border: 3px solid black;
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Modelo de caixa</h1>
+
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium tenetur numquam accusamus illo. Ad cumque,
+        repellendus tenetur sed accusantium, blanditiis asperiores culpa, sequi pariatur corrupti animi qui
+        voluptatibus! Excepturi, quaerat?
+    </p>
+
+</body>
+
+</html>
